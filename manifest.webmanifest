@@ -1,0 +1,64 @@
+{
+  "name": "Clarté — Deep Work Adaptatif",
+  "short_name": "Clarté",
+  "description": "Minuteur de travail profond adaptatif avec paysage sonore mixable hors-ligne, découpage d'intention et suivi hebdomadaire des heures réellement productives.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#F6FBF8",
+  "theme_color": "#0E9A72",
+  "categories": ["productivity", "lifestyle", "utilities"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Bloc Concentré (50 min)",
+      "short_name": "50 min",
+      "description": "Lancer directement un bloc d'immersion nette de 50 minutes",
+      "url": "./?action=start&level=3",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Lancement doux (20 min)",
+      "short_name": "20 min",
+      "description": "Démarrer un micro-bloc sans friction de 20 minutes",
+      "url": "./?action=start&level=1",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Plongée Flow (75 min)",
+      "short_name": "75 min",
+      "description": "Entrer dans une grande session créative de 75 minutes",
+      "url": "./?action=start&level=4",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
